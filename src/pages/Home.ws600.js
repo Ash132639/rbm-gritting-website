@@ -1,0 +1,1 @@
+$w('#section3').onClick((event) => {})
